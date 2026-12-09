@@ -7,5 +7,5 @@
 |---|---|---|---|---|
 | **Example Row (delete me)** | 2025-08 | Python; Bigquery; Airflow (planned) | ETL; Cloud | Pipeline from CSV→SQL→BigQuery with validation |
 
-_Last updated: 2026-12-08 04:08 UTC_
+_Last updated: 2026-12-09 01:12 UTC_
 <!-- PROJECTS_TABLE:END -->
